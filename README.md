@@ -9,6 +9,7 @@ I build and run the systems behind go-to-market: data, automation, revenue opera
 - [Moving 39K tasks a month off Zapier](https://pedrocecc10.github.io/work/zapier-to-worker.html): sign-ups and reminders rebuilt on a Cloudflare Worker, proven in shadow mode before the switch.
 - [Certificates anyone can verify](https://pedrocecc10.github.io/work/verified-certificates.html): a public verification site and the pipeline behind it.
 - [Fixing what ChatGPT says about us](https://pedrocecc10.github.io/work/ai-visibility.html): tracing wrong AI answers back to the pages that feed them.
+- [Landing pages from a text file and a photo](https://pedrocecc10.github.io/work/landing-pages.html): live-session registration pages built by a pipeline from the speaker's text and photo, with every sign-up attributed in BigQuery.
 - [Proving a new data pipeline before trusting it](https://pedrocecc10.github.io/work/ads-reporting.html): 581 days of ad spend compared day by day.
 - [An email system that checks itself](https://pedrocecc10.github.io/work/email-system.html): a flow audit and a studio with automatic checks.
 - [Zap Village](https://pedrocecc10.github.io/work/zap-village.html): 144 automations as robots on a 3D map.
