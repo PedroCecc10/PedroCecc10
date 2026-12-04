@@ -39,7 +39,6 @@ Generic versions of systems I built, with invented names and data. Each one runs
 | Data | BigQuery, Airbyte, Coupler.io, Looker Studio, Postgres, SQLite |
 | Automation and hosting | Cloudflare Workers, Zapier, n8n, Vercel, Supabase, Cloud Run, GitHub |
 | Revenue and CRM | Stripe, HubSpot, Klaviyo, Intercom, Typeform |
-| Community and events | Circle, Zoom |
 | Web and tracking | Next.js, Framer, Builder.io, Google Tag Manager, Meta Conversions API |
 | Design and email | Figma, MJML |
 | Outbound | Clay, lemlist |
